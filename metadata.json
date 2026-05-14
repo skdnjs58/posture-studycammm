@@ -1,0 +1,6 @@
+{
+  "name": "PostureGuard",
+  "description": "A smart study assistant that uses AI pose detection to monitor your posture, provides corrective missions, and tracks your focus quality.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["Real-time Pose Analysis", "Pomodoro Timer", "Study Statistics"]
+}
